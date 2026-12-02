@@ -1,0 +1,5 @@
+# Only the public website is published from this folder.
+# App source, store notes and signing keys stay local.
+/*
+!/docs/
+!/.gitignore
